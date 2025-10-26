@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bidding - ART VALLEY AUCTION</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <i class="fas fa-gavel"></i>
+                <h1>ART VALLEY AUCTION</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="auctions.html">Auctions</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn btn-outline" id="loginBtn">Login</button>
+                <button class="btn btn-primary" id="registerBtn">Register</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Bidding Hero -->
+    <section class="page-hero">
+        <div class="hero-content">
+            <h1>Live Bidding</h1>
+            <p>Participate in real-time auctions and secure your favorite artworks</p>
+        </div>
+    </section>
+
+    <!-- Bidding Interface -->
+    <section class="container">
+        <div class="bidding-interface">
+            <div class="artwork-display">
+                <div class="artwork-image-large">
+                    <img src="https://images.unsplash.com/photo-1579546929662-711aa81148cf?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Vibrant Harmony">
+                    <div class="artwork-badge">LIVE</div>
+                </div>
+                
+                <div class="artwork-details">
+                    <h2>Vibrant Harmony</h2>
+                    <p class="artist">By Mahek Sanghavi</p>
+                    <p class="artwork-description">
+                        A captivating abstract piece that explores the relationship between color and emotion. 
+                        This mixed media artwork combines acrylic paints with textured elements to create 
+                        a dynamic visual experience that changes with lighting and perspective.
+                    </p>
+                    
+                    <div class="artwork-specs">
+                        <div class="spec-item">
+                            <strong>Dimensions:</strong> 36" x 48"
+                        </div>
+                        <div class="spec-item">
+                            <strong>Medium:</strong> Acrylic on Canvas
+                        </div>
+                        <div class="spec-item">
+                            <strong>Year:</strong> 2023
+                        </div>
+                        <div class="spec-item">
+                            <strong>Condition:</strong> Excellent
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bidding-panel">
+                <div class="bidding-header">
+                    <h3>Place Your Bid</h3>
+                    <div class="time-remaining">
+                        <i class="fas fa-clock"></i>
+                        <span id="countdownTimer">15:32</span>
+                    </div>
+                </div>
+
+                <div class="current-bid-info">
+                    <div class="bid-amount">
+                        <span class="label">Current Bid</span>
+                        <span class="amount" id="currentBidDisplay">$320</span>
+                    </div>
+                    <div class="next-bid">
+                        <span class="label">Next Minimum Bid</span>
+                        <span class="amount" id="nextBidDisplay">$350</span>
+                    </div>
+                </div>
+
+                <div class="bid-form">
+                    <label for="bidAmount">Your Bid Amount ($)</label>
+                    <input type="number" id="bidAmount" min="350" step="10" value="350">
+                    <button class="btn btn-primary btn-large" id="placeBidBtn">
+                        <i class="fas fa-gavel"></i>
+                        Place Bid
+                    </button>
+                    <button class="btn btn-outline" id="autoBidBtn">
+                        <i class="fas fa-robot"></i>
+                        Set Auto Bid
+                    </button>
+                </div>
+
+                <div class="bid-history-panel">
+                    <h4>Bid History</h4>
+                    <div class="bid-history-list" id="bidHistoryList">
+                        <div class="bid-history-item">
+                            <span class="bidder">John D.</span>
+                            <span class="bid-amount">$320</span>
+                            <span class="bid-time">2 minutes ago</span>
+                        </div>
+                        <div class="bid-history-item">
+                            <span class="bidder">Sarah M.</span>
+                            <span class="bid-amount">$300</span>
+                            <span class="bid-time">15 minutes ago</span>
+                        </div>
+                        <div class="bid-history-item">
+                            <span class="bidder">Mike R.</span>
+                            <span class="bid-amount">$280</span>
+                            <span class="bid-time">1 hour ago</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bidding-tips">
+                    <h4>Bidding Tips</h4>
+                    <ul>
+                        <li>Bids are binding - please bid carefully</li>
+                        <li>All bids must meet the minimum increment</li>
+                        <li>Winning bidders will be notified immediately</li>
+                        <li>Payment must be completed within 24 hours</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Similar Artworks -->
+    <section class="container">
+        <div class="similar-artworks">
+            <h2>You Might Also Like</h2>
+            <div class="artworks-grid">
+                <div class="similar-artwork">
+                    <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Similar Artwork">
+                    <h4>Serene Contemplation</h4>
+                    <p>Current Bid: $480</p>
+                    <button class="btn btn-outline">View Auction</button>
+                </div>
+                <div class="similar-artwork">
+                    <img src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Similar Artwork">
+                    <h4>Mountain Solitude</h4>
+                    <p>Current Bid: $275</p>
+                    <button class="btn btn-outline">View Auction</button>
+                </div>
+                <div class="similar-artwork">
+                    <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Similar Artwork">
+                    <h4>Urban Rhythm</h4>
+                    <p>Current Bid: $520</p>
+                    <button class="btn btn-outline">View Auction</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Art Valley</h3>
+                <p>Premier online art auction platform connecting collectors with extraordinary artworks from around the world.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="auctions.html">Auctions</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Categories</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Paintings</a></li>
+                    <li><a href="#">Sculptures</a></li>
+                    <li><a href="#">Photography</a></li>
+                    <li><a href="#">Digital Art</a></li>
+                    <li><a href="#">Mixed Media</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Newsletter</h3>
+                <p>Subscribe to get updates on new auctions and exclusive offers.</p>
+                <form id="newsletterForm">
+                    <input type="email" id="newsletterEmail" placeholder="Your Email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 Art Valley Auction. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Login to Your Account</h2>
+            <form id="loginForm">
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit" class="btn btn-primary">Login</button>
+            </form>
+            <p>Don't have an account? <a href="#" id="switchToRegister">Register here</a></p>
+        </div>
+    </div>
+
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Create New Account</h2>
+            <form id="registerForm">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <input type="password" placeholder="Confirm Password" required>
+                <button type="submit" class="btn btn-primary">Register</button>
+            </form>
+            <p>Already have an account? <a href="#" id="switchToLogin">Login here</a></p>
+        </div>
+    </div>
+
+    <div id="autoBidModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Set Auto Bid</h2>
+            <p>Set your maximum bid and let our system bid for you automatically.</p>
+            <form id="autoBidForm">
+                <label>Maximum Bid Amount</label>
+                <input type="number" id="maxBidAmount" min="350" step="10" required>
+                <label>Bid Increment</label>
+                <select id="bidIncrement">
+                    <option value="10">$10</option>
+                    <option value="25">$25</option>
+                    <option value="50">$50</option>
+                    <option value="100">$100</option>
+                </select>
+                <button type="submit" class="btn btn-primary">Activate Auto Bid</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="bidding-script.js"></script>
+</body>
+</html>

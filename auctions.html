@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Auctions - ART VALLEY AUCTION</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <i class="fas fa-gavel"></i>
+                <h1>ART VALLEY AUCTION</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="auctions.html" class="active">Auctions</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn btn-outline" id="loginBtn">Login</button>
+                <button class="btn btn-primary" id="registerBtn">Register</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Auctions Hero -->
+    <section class="page-hero">
+        <div class="hero-content">
+            <h1>Live Auctions</h1>
+            <p>Discover extraordinary artworks from renowned artists and emerging talents. Bid now on exclusive pieces.</p>
+        </div>
+    </section>
+
+    <!-- Auction Filters -->
+    <section class="container">
+        <div class="filters-section">
+            <div class="filters-header">
+                <h2>Current Auctions</h2>
+                <div class="auction-stats">
+                    <span class="live-count"><i class="fas fa-circle"></i> 12 Live Auctions</span>
+                    <span class="ending-soon">8 Ending Soon</span>
+                </div>
+            </div>
+            
+            <div class="filters-grid">
+                <div class="filter-group">
+                    <label>Category</label>
+                    <select id="categoryFilter">
+                        <option value="all">All Categories</option>
+                        <option value="paintings">Paintings</option>
+                        <option value="sculptures">Sculptures</option>
+                        <option value="photography">Photography</option>
+                        <option value="digital">Digital Art</option>
+                        <option value="mixed">Mixed Media</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label>Price Range</label>
+                    <select id="priceFilter">
+                        <option value="all">Any Price</option>
+                        <option value="0-500">Under $500</option>
+                        <option value="500-2000">$500 - $2,000</option>
+                        <option value="2000-5000">$2,000 - $5,000</option>
+                        <option value="5000+">Over $5,000</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label>Time Left</label>
+                    <select id="timeFilter">
+                        <option value="all">Any Time</option>
+                        <option value="1h">Ending in 1 Hour</option>
+                        <option value="24h">Ending in 24 Hours</option>
+                        <option value="3d">Ending in 3 Days</option>
+                        <option value="7d">Ending in 7 Days</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label>Sort By</label>
+                    <select id="sortFilter">
+                        <option value="ending">Ending Soonest</option>
+                        <option value="newest">Newly Listed</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Auctions Grid -->
+    <section class="container">
+        <div class="auctions-grid" id="auctionsGrid">
+            <!-- Auction items loaded by JavaScript -->
+        </div>
+        
+        <!-- Load More Button -->
+        <div class="load-more-section">
+            <button class="btn btn-outline" id="loadMoreBtn">Load More Auctions</button>
+        </div>
+    </section>
+
+    <!-- Upcoming Auctions -->
+    <section class="container">
+        <div class="upcoming-section">
+            <h2>Upcoming Auctions</h2>
+            <div class="upcoming-grid">
+                <div class="upcoming-card">
+                    <div class="upcoming-date">
+                        <span class="date-day">15</span>
+                        <span class="date-month">DEC</span>
+                    </div>
+                    <div class="upcoming-info">
+                        <h3>Modern Masters Collection</h3>
+                        <p>Featuring contemporary artworks from leading modern artists</p>
+                        <span class="starting-soon">Starts in 3 days</span>
+                    </div>
+                    <button class="btn btn-outline">Set Reminder</button>
+                </div>
+                
+                <div class="upcoming-card">
+                    <div class="upcoming-date">
+                        <span class="date-day">22</span>
+                        <span class="date-month">DEC</span>
+                    </div>
+                    <div class="upcoming-info">
+                        <h3>Asian Art Special</h3>
+                        <p>Traditional and contemporary Asian artworks</p>
+                        <span class="starting-soon">Starts in 10 days</span>
+                    </div>
+                    <button class="btn btn-outline">Set Reminder</button>
+                </div>
+                
+                <div class="upcoming-card">
+                    <div class="upcoming-date">
+                        <span class="date-day">05</span>
+                        <span class="date-month">JAN</span>
+                    </div>
+                    <div class="upcoming-info">
+                        <h3>New Year Collection</h3>
+                        <p>Start the year with exceptional artworks</p>
+                        <span class="starting-soon">Starts in 24 days</span>
+                    </div>
+                    <button class="btn btn-outline">Set Reminder</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Art Valley</h3>
+                <p>Premier online art auction platform connecting collectors with extraordinary artworks from around the world.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="auctions.html">Auctions</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Categories</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Paintings</a></li>
+                    <li><a href="#">Sculptures</a></li>
+                    <li><a href="#">Photography</a></li>
+                    <li><a href="#">Digital Art</a></li>
+                    <li><a href="#">Mixed Media</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Newsletter</h3>
+                <p>Subscribe to get updates on new auctions and exclusive offers.</p>
+                <form id="newsletterForm">
+                    <input type="email" id="newsletterEmail" placeholder="Your Email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 Art Valley Auction. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Login to Your Account</h2>
+            <form id="loginForm">
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit" class="btn btn-primary">Login</button>
+            </form>
+            <p>Don't have an account? <a href="#" id="switchToRegister">Register here</a></p>
+        </div>
+    </div>
+
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Create New Account</h2>
+            <form id="registerForm">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <input type="password" placeholder="Confirm Password" required>
+                <button type="submit" class="btn btn-primary">Register</button>
+            </form>
+            <p>Already have an account? <a href="#" id="switchToLogin">Login here</a></p>
+        </div>
+    </div>
+
+    <div id="bidModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="bidItemTitle">Place Your Bid</h2>
+            <div class="bid-info">
+                <p>Current Bid: $<span id="currentBidAmount">0</span></p>
+                <p>Minimum Bid: $<span id="minBidAmount">0</span></p>
+            </div>
+            <form id="bidForm">
+                <input type="number" id="bidAmount" placeholder="Enter your bid amount" required>
+                <button type="submit" class="btn btn-primary">Place Bid</button>
+            </form>
+            <div class="bid-history">
+                <h3>Bid History</h3>
+                <div id="bidHistoryList"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="auctions-script.js"></script>
+</body>
+</html>

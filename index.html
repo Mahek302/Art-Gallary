@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ART VALLEY AUCTION - Premium Art Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <i class="fas fa-gavel"></i>
+                <h1>ART VALLEY AUCTION</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#featured">Auctions</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn btn-outline" id="loginBtn">Login</button>
+                <button class="btn btn-primary" id="registerBtn">Register</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Discover Extraordinary Artworks</h2>
+            <p>Join our exclusive auctions featuring masterpieces from renowned artists and emerging talents. Bid on unique pieces that will transform your collection.</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" id="exploreBtn">Explore Auctions</button>
+                <button class="btn btn-outline" id="howItWorksBtn">How It Works</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Auctions -->
+    <section class="container" id="featured">
+        <div class="section-title">
+            <h2>Featured Auctions</h2>
+        </div>
+        <div class="auctions-grid" id="auctionsGrid">
+            <!-- Auction items will be loaded by JavaScript -->
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="container" id="about">
+        <div class="about-section">
+            <div class="section-title">
+                <h2>About Art Valley</h2>
+            </div>
+            <div class="about-content">
+                <p>Art Valley is being run by a team of art enthusiasts having many years of experience in the art field and affiliations with one of the oldest art collectors families. Founded by members from an ardent art collectors family and envisaged by the zeal and the passion to boost the value of the artist works in the existing market - is the rationale behind Art Valley Auction inception.</p>
+                <p>This is purely a platform to encourage art connoisseurs and lovers, to dabble with artifacts & artworks auctioning. In this digital era where online has become the best virtual option and seems to have successfully contributed to the existing economies, even globally.</p>
+                <p>We hope your experience with us is truly exceptional. At Art Valley Auction there is no buyers' premium and the final closing bid is the hammer price / final price with additional applicable taxes. We look forward to your active participation with the most prominent names in the modern Indian art scene.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="container" id="contact">
+        <div class="contact-section">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>101/209 South Ex. Plaza-II<br>Masjid Moth South Extn. Part - II<br>Mumbai 400097</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>Info@artvalley.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+91-8369791499</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                        <input type="email" id="email" placeholder="Your Email" required>
+                        <input type="text" id="subject" placeholder="Subject">
+                        <textarea id="message" placeholder="Your Message" required></textarea>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <h3>Art Valley</h3>
+                <p>Premier online art auction platform connecting collectors with extraordinary artworks from around the world.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#featured">Auctions</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Categories</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Paintings</a></li>
+                    <li><a href="#">Sculptures</a></li>
+                    <li><a href="#">Photography</a></li>
+                    <li><a href="#">Digital Art</a></li>
+                    <li><a href="#">Mixed Media</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Newsletter</h3>
+                <p>Subscribe to get updates on new auctions and exclusive offers.</p>
+                <form id="newsletterForm">
+                    <input type="email" id="newsletterEmail" placeholder="Your Email" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2024 Art Valley Auction. All rights reserved.</p>
+        </div>
+    </footer>
+
+        <!-- Login Modal  -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Login to Your Account</h2>
+            <form id="loginForm">
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="password" name="password" placeholder="Password" required>
+                <button type="submit" class="btn btn-primary">Login</button>
+            </form>
+            <div class="auth-options">
+                <p>Don't have an account? <a href="#" id="switchToRegister">Register here</a></p>
+                <div class="guest-option">
+                    <p>Or continue as guest to start bidding immediately</p>
+                    <button class="btn btn-guest" id="continueAsGuest">Continue as Guest</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Enhanced Bid Modal -->
+    <div id="bidModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div class="live-indicator">
+                <i class="fas fa-circle"></i>
+                LIVE BIDDING
+            </div>
+            <h2 id="bidItemTitle">Place Your Bid</h2>
+            
+            <div class="bid-info">
+                <p><strong>Current Bid:</strong> $<span id="currentBidAmount">0</span></p>
+                <p><strong>Minimum Bid:</strong> $<span id="minBidAmount">0</span></p>
+            </div>
+
+            <div class="bid-notification" id="bidNotification">
+                <i class="fas fa-info-circle"></i>
+                <span id="notificationText">Bids update in real-time from all users</span>
+            </div>
+
+            <form id="bidForm">
+                <label for="bidAmount">Your Bid Amount ($)</label>
+                <input type="number" id="bidAmount" placeholder="Enter your bid amount" required>
+                <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-gavel"></i>
+                    Place Bid
+                </button>
+            </form>
+
+            <div class="bid-history">
+                <h3>Recent Bids</h3>
+                <div id="bidHistoryList"></div>
+            </div>
+
+            <div class="bid-tips">
+                <h4>Bidding Tips</h4>
+                <ul>
+                    <li>✅ All bids are final and binding</li>
+                    <li>✅ Bid amounts must meet minimum requirements</li>
+                    <li>✅ Updates happen in real-time across all devices</li>
+                    <li>✅ Highest bid wins when time expires</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Register Modal -->
+        <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Create New Account</h2>
+            <form id="registerForm">
+                <input type="text" name="name" placeholder="Full Name" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <input type="password" name="password" placeholder="Password" required>
+                <input type="password" name="confirmPassword" placeholder="Confirm Password" required>
+                <button type="submit" class="btn btn-primary">Register</button>
+            </form>
+            <p>Already have an account? <a href="#" id="switchToLogin">Login here</a></p>
+        </div>
+    </div>
+
+    <!-- Bid Modal -->
+    <div id="bidModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="bidItemTitle">Place Your Bid</h2>
+            <div class="bid-info">
+                <p>Current Bid: $<span id="currentBidAmount">0</span></p>
+                <p>Minimum Bid: $<span id="minBidAmount">0</span></p>
+            </div>
+            <form id="bidForm">
+                <input type="number" id="bidAmount" placeholder="Enter your bid amount" required>
+                <button type="submit" class="btn btn-primary">Place Bid</button>
+            </form>
+            <div class="bid-history">
+                <h3>Bid History</h3>
+                <div id="bidHistoryList"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+        <!-- How It Works Modal -->
+    <div id="howItWorksModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>How Art Valley Auctions Work</h2>
+            
+            <div class="how-it-works-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h4>Register & Verify</h4>
+                        <p>Create your free account and complete the verification process to start bidding.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h4>Browse Artworks</h4>
+                        <p>Explore our curated collection of paintings, sculptures, and digital art from renowned artists.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h4>Place Your Bid</h4>
+                        <p>Bid on your favorite artworks. Set maximum bids or bid manually in real-time.</p>
+                    </div>
+                </div>
+                
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h4>Win & Collect</h4>
+                        <p>If you win, complete payment and arrange for secure shipping or gallery pickup.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="auction-tips">
+                <h4>Auction Tips</h4>
+                <ul>
+                    <li>✅ Research artists and artwork values before bidding</li>
+                    <li>✅ Set a budget and stick to it</li>
+                    <li>✅ Watch items to receive bidding reminders</li>
+                    <li>✅ Bid confidently but avoid emotional bidding</li>
+                    <li>✅ Read all terms and conditions carefully</li>
+                </ul>
+            </div>
+            
+            <div class="modal-actions">
+                <button class="btn btn-primary" onclick="openModal('registerModal')">Start Bidding Now</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
